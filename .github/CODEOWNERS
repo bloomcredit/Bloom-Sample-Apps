@@ -2,6 +2,10 @@
 # The two marked sections are maintained by bloomcredit/repo-management.
 # Add this repo's own path rules between them; those lines are yours.
 
+# >>> repo-management: default owner (managed section, do not edit) >>>
+* @bloomcredit/platform
+# <<< repo-management: default owner <<<
+
 # >>> repo-management: shared ownership (managed section, do not edit) >>>
 /.github/           @bloomcredit/platform
 /CODEOWNERS         @bloomcredit/platform
